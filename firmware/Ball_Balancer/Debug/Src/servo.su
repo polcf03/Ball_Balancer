@@ -1,0 +1,2 @@
+../Src/servo.c:9:6:Servo_Init	4	static
+../Src/servo.c:43:6:Servo_SetAngle	24	static

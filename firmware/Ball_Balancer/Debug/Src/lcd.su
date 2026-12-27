@@ -1,0 +1,9 @@
+../Src/lcd.c:11:13:LCD_DelayMs	24	static,ignoring_inline_asm
+../Src/lcd.c:17:13:LCD_SendNibble	24	static
+../Src/lcd.c:24:13:LCD_SendByte	16	static
+../Src/lcd.c:29:13:LCD_Command	16	static
+../Src/lcd.c:33:6:LCD_Init	8	static
+../Src/lcd.c:59:6:LCD_Clear	8	static
+../Src/lcd.c:64:6:LCD_SetCursor	24	static
+../Src/lcd.c:70:6:LCD_Print	16	static
+../Src/lcd.c:76:6:LCD_PrintLine	24	static

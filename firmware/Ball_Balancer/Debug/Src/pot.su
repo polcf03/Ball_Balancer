@@ -1,0 +1,2 @@
+../Src/pot.c:15:6:Pot_Init	4	static
+../Src/pot.c:26:7:Pot_ReadSetpoint_cm	24	static

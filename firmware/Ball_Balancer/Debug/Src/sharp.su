@@ -1,0 +1,6 @@
+../Src/sharp.c:30:6:GPIO_inicializar_sharp	4	static
+../Src/sharp.c:42:6:ADC_inicializar	4	static
+../Src/sharp.c:69:10:ADC_conversion_canal	16	static
+../Src/sharp.c:89:10:ADC_conversion	8	static
+../Src/sharp.c:93:14:voltaje_a_distancia_cm	24	static
+../Src/sharp.c:111:7:Sharp_medir_distancia_cm	32	static
