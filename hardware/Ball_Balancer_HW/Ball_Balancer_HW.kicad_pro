@@ -256,7 +256,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Proyecto_IIEIA_Esquematico.kicad_pro",
+    "filename": "Ball_Balancer_HW.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -424,8 +424,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Proyecto_IIEIA_Esquematico.kicad_sch",
-        "name": "Proyecto_IIEIA_Esquematico",
+        "filename": "Ball_Balancer_HW.kicad_sch",
+        "name": "Ball_Balancer_HW",
         "uuid": "31cb2a2d-d036-4814-b9fd-8af9d077a7fd"
       }
     ],
@@ -435,7 +435,7 @@
   "sheets": [
     [
       "31cb2a2d-d036-4814-b9fd-8af9d077a7fd",
-      "Proyecto_IIEIA_Esquematico"
+      "Ball_Balancer_HW"
     ]
   ],
   "text_variables": {},

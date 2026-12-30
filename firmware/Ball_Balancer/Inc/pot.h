@@ -8,7 +8,7 @@
 #define POT_MAX_CM          20.0f
 
 // Cambia a 1 si al girar hacia la derecha disminuye en lugar de aumentar
-#define POT_INVERT          0
+#define POT_INVERT          1
 
 void  Pot_Init(void);
 float Pot_ReadSetpoint_cm(void);

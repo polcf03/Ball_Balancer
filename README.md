@@ -59,7 +59,7 @@ Ball_Balancer/
 | **20 kΩ Potentiometer** | Wiper (center pin) | `PB0` (`ADC1_IN8`) | `A3` (`CN8`) — Outer pins to **`3.3V`** and **`GND`** |
 | **Servomotor** | PWM signal (`50 Hz`) | `PA6` (`TIM3_CH1`) | `D12` (`CN5`) — External `5V` supply recommended (shared `GND`) |
 | **I2C 1602 LCD** | `SCL` / `SDA` | `PB8` / `PB9` (`I2C1`) | `D15` / `D14` (`CN5`) — Power module with `5V` and `GND` |
-| **Start/Stop Button** | Digital input | `PC5` | `CN10` — Connected to `GND` (internal pull-up, active `LOW`) |
+| **Start/Stop Button** | Digital input | `PC1` | `A4` (`CN8`) — Connected to `GND` (internal pull-up, active `LOW`) |
 | **Red LED (`STOP`)** | Digital output | `PA1` | `A1` (`CN8`) — Active `HIGH` via `220 Ω` resistor to `GND` |
 | **Green LED (`START`)** | Digital output | `PA4` | `A2` (`CN8`) — Active `HIGH` via `220 Ω` resistor to `GND` |
 
@@ -115,5 +115,5 @@ The system always boots into **`STOP`** mode for safety:
 - **Track physical center offset:** adjust `SENSOR_OFFSET_CM` (`0.3f`) in `firmware/Ball_Balancer/Src/sharp.c`.
 - **Beam tilt polarity:** swap `SERVO_DIR` between `(-1.0f)` and `(1.0f)` in `firmware/Ball_Balancer/Src/main.c`.
 - **Potentiometer rotation direction:** set `POT_INVERT` (`0` or `1`) in `firmware/Ball_Balancer/Inc/pot.h`.
-- **Use the onboard Nucleo blue button (`PC13`):** change `BTN_PIN` from `5U` to `13U` in `firmware/Ball_Balancer/Src/main.c`.
+- **Use the onboard Nucleo blue button (`PC13`):** change `BTN_PIN` from `1U` to `13U` in `firmware/Ball_Balancer/Src/main.c`.
 - **PID tuning:** adjust `KP_INIT`, `KI_INIT`, `KD_INIT`, and `MAX_ANGLE_DEG` in `firmware/Ball_Balancer/Src/main.c`.

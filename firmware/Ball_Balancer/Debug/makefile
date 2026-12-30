@@ -59,8 +59,8 @@ all: main-build
 main-build: Ball_Balancer.elf secondary-outputs
 
 # Tool invocations
-Ball_Balancer.elf Ball_Balancer.map: $(OBJS) $(USER_OBJS) D:\Uni\Assignatures\IIEIA\Proyecto_IIEIA\Ball_Balancer\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Ball_Balancer.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\Uni\Assignatures\IIEIA\Proyecto_IIEIA\Ball_Balancer\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Ball_Balancer.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Ball_Balancer.elf Ball_Balancer.map: $(OBJS) $(USER_OBJS) D:\Uni\Assignatures\IIEIA\Ball_Balancer\firmware\Ball_Balancer\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Ball_Balancer.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\Uni\Assignatures\IIEIA\Ball_Balancer\firmware\Ball_Balancer\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Ball_Balancer.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

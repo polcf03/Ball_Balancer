@@ -24,12 +24,12 @@
 #define SERVO_DIR           (-1.0f)
 
 // Pines de interfaz de usuario (ajusta aqui si cambias el cableado):
-// - Boton Start/Stop: PC5 (SW1 en el esquema, a GND -> activo en LOW)
+// - Boton Start/Stop: PC1 (A4 en Nucleo, a GND -> activo en LOW)
 //   (si quieres usar el boton azul de la Nucleo, cambia BTN_PIN a 13U)
 // - LED Rojo (STOP):  PA1 (activo en HIGH, con resistencia de 220 Ohm a GND)
 // - LED Verde (START): PA4 (activo en HIGH, con resistencia de 220 Ohm a GND)
 // - Potenciometro 20k: PB0 (A3, 3.3V y GND en extremos)
-#define BTN_PIN             5U
+#define BTN_PIN             1U
 #define LED_RED_PIN         1U
 #define LED_GREEN_PIN       4U
 
@@ -51,7 +51,7 @@ static void UI_Init(void) {
     GPIOA->MODER &= ~((3U << (LED_RED_PIN * 2U)) | (3U << (LED_GREEN_PIN * 2U)));
     GPIOA->MODER |=   (1U << (LED_RED_PIN * 2U)) | (1U << (LED_GREEN_PIN * 2U));
 
-    // Boton Start/Stop (PC5) como entrada digital con pull-up interno
+    // Boton Start/Stop (PC1) como entrada digital con pull-up interno
     GPIOC->MODER &= ~(3U << (BTN_PIN * 2U));
     GPIOC->PUPDR &= ~(3U << (BTN_PIN * 2U));
     GPIOC->PUPDR |=  (1U << (BTN_PIN * 2U));
